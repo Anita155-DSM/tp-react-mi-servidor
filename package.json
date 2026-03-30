@@ -1,0 +1,24 @@
+{
+  "name": "tp-react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "node index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anita155-DSM/tp-react-mi-servidor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Anita155-DSM/tp-react-mi-servidor/issues"
+  },
+  "homepage": "https://github.com/Anita155-DSM/tp-react-mi-servidor#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
