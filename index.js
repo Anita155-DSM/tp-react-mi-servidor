@@ -1,5 +1,4 @@
 import express from 'express';
-// ¡Importante incluir la extensión .js!
 import itemRoutes from './routes/itemRoutes.js';
 
 const app = express();
